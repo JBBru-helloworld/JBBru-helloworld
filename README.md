@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  BSc (Hons) Software Engineering, Sunway University &amp; Lancaster University &nbsp;路&nbsp; CGPA 3.95<br>
+  BSc (Hons) Software Engineering, Sunway University &amp; Lancaster University &nbsp;&middot;&nbsp; CGPA 3.95<br>
   Previously Data Science Intern at Touch 'n Go Digital and Junior Software Engineer at Plandora
 </p>
 
@@ -23,8 +23,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JBBru-helloworld/payments-fraud-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-01-fraud-detection-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-01-fraud-detection-light.svg"><img src="assets/plates/specimen-01-fraud-detection-light.svg" alt="Fraud Detection: LightGBM model on 590K card transactions, with leakage-safe time splits, SHAP explanations, a cost-based threshold and a Dockerised FastAPI service." width="49%"></picture></a>
-  <a href="https://inklusif.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-02-inklusif-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-02-inklusif-light.svg"><img src="assets/plates/specimen-02-inklusif-light.svg" alt="Inklusif: Inclusive employment platform for Malaysia: Gemini resume parsing and matching, Guardian AI for ableist language, and real-time voice and video." width="49%"></picture></a>
+  <a href="https://github.com/JBBru-helloworld/payments-fraud-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-01-fraud-detection-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-01-fraud-detection-light.svg"><img src="assets/plates/specimen-01-fraud-detection-light.svg" alt="Fraud Detection: LightGBM on 590K card transactions, with leakage-safe time splits, SHAP explanations and a cost-based threshold, served by FastAPI." width="49%"></picture></a>
+  <a href="https://inklusif.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-02-inklusif-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-02-inklusif-light.svg"><img src="assets/plates/specimen-02-inklusif-light.svg" alt="Inklusif: Inclusive hiring platform for Malaysia: Gemini resume parsing and matching, Guardian AI for ableist language, live voice and video." width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/JBBru-helloworld/pengyou"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-03-pengyou-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-03-pengyou-light.svg"><img src="assets/plates/specimen-03-pengyou-light.svg" alt="PengYou: Budgeting web app where a virtual pet rewards better financial habits. Pitched at ImagineHack 2024." width="49%"></picture></a>
@@ -48,8 +48,8 @@
 </p>
 
 <p align="center">
-  <a href="https://jbbru.com">jbbru.com</a> &nbsp;路&nbsp;
-  <a href="https://www.linkedin.com/in/joshuabonham03">LinkedIn</a> &nbsp;路&nbsp;
-  <a href="https://www.instagram.com/jb_bru/">Instagram</a> &nbsp;路&nbsp;
+  <a href="https://jbbru.com">jbbru.com</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/joshuabonham03">LinkedIn</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.instagram.com/jb_bru/">Instagram</a> &nbsp;&middot;&nbsp;
   <a href="https://x.com/jb_bru3">X</a>
 </p>
