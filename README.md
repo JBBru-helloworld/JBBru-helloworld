@@ -1,53 +1,55 @@
-# About Me:
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/header-light.svg"><img src="assets/plates/header-light.svg" alt="Planche I: an engraving of a head in profile with the brain exposed, labelled with my areas of work. Joshua Bonham, Software and Machine Learning Engineer."></picture>
+</p>
 
-From a small island called Mauritius to building software in Malaysia, I’ve always seen technology as a bridge to bigger opportunities. Graduated as a Software Engineering student, I specialise in full-stack development with a focus on creating AI-first, interactive, user-friendly applications that solve real problems.
+<p align="center">
+  <em>Software and ML engineer from Mauritius. I build machine learning systems and the products around them:<br>
+  models evaluated honestly, APIs that ship, and interfaces people actually enjoy using.</em>
+</p>
 
-💻 **My experience spans**:
+<p align="center">
+  BSc (Hons) Software Engineering, Sunway University &amp; Lancaster University &nbsp;路&nbsp; CGPA 3.95<br>
+  Previously Data Science Intern at Touch 'n Go Digital and Junior Software Engineer at Plandora
+</p>
 
-Frontend: TypeScript, React, JavaScript, HTML/CSS, UI/UX principles, performance optimisation
+<br>
 
-Backend: Python (FastAPI), Node.js, REST APIs, SQL/NoSQL databases, Supabase, Google Gemini AI
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/systema-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/systema-light.svg"><img src="assets/plates/systema-light.svg" alt="Planche II, Systema: a neuron for machine learning and AI, an eye for interface and design, and a vertebra for backend and cloud, each with the tools I use."></picture>
+</p>
 
-Other: Agile teamwork, Git, cloud deployment, AI-powered features (OCR, LLM integration)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/divider-specimina-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/divider-specimina-light.svg"><img src="assets/plates/divider-specimina-light.svg" alt="Planche III: Specimina, selected projects"></picture>
+</p>
 
-**Highlights so far**:
+<p align="center">
+  <a href="https://github.com/JBBru-helloworld/payments-fraud-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-01-fraud-detection-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-01-fraud-detection-light.svg"><img src="assets/plates/specimen-01-fraud-detection-light.svg" alt="Fraud Detection: LightGBM model on 590K card transactions, with leakage-safe time splits, SHAP explanations, a cost-based threshold and a Dockerised FastAPI service." width="49%"></picture></a>
+  <a href="https://inklusif.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-02-inklusif-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-02-inklusif-light.svg"><img src="assets/plates/specimen-02-inklusif-light.svg" alt="Inklusif: Inclusive employment platform for Malaysia: Gemini resume parsing and matching, Guardian AI for ableist language, and real-time voice and video." width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/JBBru-helloworld/pengyou"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-03-pengyou-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-03-pengyou-light.svg"><img src="assets/plates/specimen-03-pengyou-light.svg" alt="PengYou: Budgeting web app where a virtual pet rewards better financial habits. Pitched at ImagineHack 2024." width="49%"></picture></a>
+  <a href="https://github.com/Spimy/mapetite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-04-mapetite-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-04-mapetite-light.svg"><img src="assets/plates/specimen-04-mapetite-light.svg" alt="Mapetite: Flutter app pairing people with nearby food merchants through routine matching, location and Gemini semantic search. I led design and integration." width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/JBBru-helloworld/Budget-Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-05-budget-tracker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-05-budget-tracker-light.svg"><img src="assets/plates/specimen-05-budget-tracker-light.svg" alt="OCR Budget Tracker: Photograph a receipt, get itemised expenses. Gemini OCR cuts manual entry by 80%, behind a containerised FastAPI backend." width="49%"></picture></a>
+  <a href="https://jbbru.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/specimen-06-jbbru-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/specimen-06-jbbru-light.svg"><img src="assets/plates/specimen-06-jbbru-light.svg" alt="jbbru.com: My portfolio as a flight: a split-flap departures board, passport stamps and an X-ray security check run by the fraud model." width="49%"></picture></a>
+</p>
 
-Built an [AI-Powered Employment App for Persons with Disabilities](https://inklusif.org/) with AI-powered resume scanning, multilingual translations, offer letter generation & multistakeholder management.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/divider-vestigia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/divider-vestigia-light.svg"><img src="assets/plates/divider-vestigia-light.svg" alt="Planche IV: Vestigia, my contribution graph"></picture>
+</p>
 
-Placed 2nd at ImagineHack, developing a virtual pet system called [PengYou](https://pengyou.spimy.dev/) that uses large language models to provide personalised financial nudges.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JBBru-helloworld/JBBru-helloworld/output/github-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JBBru-helloworld/JBBru-helloworld/output/github-snake.svg"><img alt="Bobbeh the snake eating my contribution graph" src="https://raw.githubusercontent.com/JBBru-helloworld/JBBru-helloworld/output/github-snake.svg"></picture>
+</p>
 
-Explored Scala and game development, sharpening my problem-solving and systems thinking.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/plates/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/plates/footer-light.svg"><img src="assets/plates/footer-light.svg" alt="Ex libris Joshua Bonham" width="70%"></picture>
+</p>
 
-What drives me is building applications people want to use, tools that are both functional and enjoyable. Whether it’s experimenting with AI features, contributing to hackathons, or refining UI for smoother experiences, I’m passionate about turning ideas into working solutions.
-
-<!--# 🌐 Socials:
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/jb_bru/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshuabonham03)-->
-
-# Tech Stack:
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![SvelteKit](https://img.shields.io/badge/sveltekit-%23ff3e00.svg?style=for-the-badge&logo=svelte&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) <!--![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white)--> ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) <!--![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)--> ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)<!--![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)--> ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) <!--![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)--> ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white)
-
-# 🐍 Say hi to Bobbeh Da Snake!
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JBBru-helloworld/JBBru-helloworld/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JBBru-helloworld/JBBru-helloworld/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/JBBru-helloworld/JBBru-helloworld/output/github-snake.svg" />
-</picture>
-
-<!--
-# GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=JBBru-helloworld&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=JBBru-helloworld&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=JBBru-helloworld&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-# GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=JBBru-helloworld&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=JBBru-helloworld&icon=0&color=0)](https://visitcount.itsvg.in)
--->
+<p align="center">
+  <a href="https://jbbru.com">jbbru.com</a> &nbsp;路&nbsp;
+  <a href="https://www.linkedin.com/in/joshuabonham03">LinkedIn</a> &nbsp;路&nbsp;
+  <a href="https://www.instagram.com/jb_bru/">Instagram</a> &nbsp;路&nbsp;
+  <a href="https://x.com/jb_bru3">X</a>
+</p>
